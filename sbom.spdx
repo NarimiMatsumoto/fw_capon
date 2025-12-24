@@ -1,0 +1,1710 @@
+# SPDX document for project FW_CAPON
+SPDXVersion: SPDX-2.2
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: FW_CAPON
+DocumentNamespace: http://spdx.org/spdxdocs/FW_CAPON-4306d2ae-59b1-4429-aad6-ff72c97c90c2
+Creator: Tool: ESP-IDF SBOM builder
+Created: 2025-11-19T08:47:35Z
+CreatorComment: <text>Draft esp-idf POC SBOM document in SPDX format. Unofficial content for demonstration purposes only.</text>
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-PROJECT-FW-CAPON
+
+# project FW_CAPON
+PackageName: project-FW_CAPON
+SPDXID: SPDXRef-PROJECT-FW-CAPON
+PackageVersion: v1.0.0-8-gbb17a85-dirty
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-2-Clause-Views AND BSD-3-Clause AND CC0-1.0 AND MIT AND Unlicense
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2017 SiFive Inc.
+2021 Amazon.com, Inc. or its affiliates
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2006 Bertrik Sikken (bertrik@sikken.nl)
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2016-2021 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2017-2021 Espressif Systems (Shanghai) CO LTD
+2015-2019 Cadence Design Systems, Inc.
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2013-2021 Espressif Systems (Shanghai) CO LTD
+2016-2022 Espressif Systems (Shanghai) CO LTD
+2015, 2016 Intel Corporation.
+2017-2023 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2017 PHYTEC Messtechnik GmbH
+2020 Diego Elio Pettenò
+2018-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2006-2016 Matthew Conte
+2021 Espressif Systems (Shanghai) CO LTD
+2020 Cambridge Consultants Ltd.
+2010-2021 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2015,2016 Intel Corporation
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2013-2024 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2017-2025 Espressif Systems (Shanghai) CO LTD
+2016 Intel Corporation
+2003-2005, Jouni Malinen <j@w1.fi>
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2016-2024 Espressif Systems (Shanghai) CO LTD
+2020 Cambridge Consultants Ltd
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD
+2016-2025 Espressif Systems (Shanghai) CO LTD
+2020 Amazon.com, Inc. or its affiliates
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2013-2022 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2019 Ha Thach (tinyusb.org),
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2016-2023 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2019 Cadence Design Systems, Inc
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+1994-2009 Red Hat, Inc.
+2024 Matthew Conte</text>
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:espressif:esp-idf:5.5-dirty:*:*:*:*:*:*:*
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-TOOLCHAIN-riscv32-esp-elf
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-cxx
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-esp-common
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-freertos
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-log
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-main
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-newlib
+Relationship: SPDXRef-PROJECT-FW-CAPON DEPENDS_ON SPDXRef-COMPONENT-riscv
+
+# riscv32-esp-elf toolchain
+PackageName: toolchain-riscv32-esp-elf
+PackageSummary: <text>Toolchain for 32-bit RISC-V based on GCC</text>
+SPDXID: SPDXRef-TOOLCHAIN-riscv32-esp-elf
+PackageVersion: esp-14.2.0_20241119
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: https://github.com/espressif/crosstool-NG/releases/download/esp-14.2.0_20241119/riscv32-esp-elf-14.2.0_20241119-x86_64-w64-mingw32.zip
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 WITH LLVM-exception AND BSD-2-Clause-Views AND BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+
+# aimez component
+PackageName: component-aimez
+SPDXID: SPDXRef-COMPONENT-aimez
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+
+# app_update component
+PackageName: component-app_update
+SPDXID: SPDXRef-COMPONENT-app-update
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/app_update
+Relationship: SPDXRef-COMPONENT-app-update DEPENDS_ON SPDXRef-COMPONENT-esp-app-format
+Relationship: SPDXRef-COMPONENT-app-update DEPENDS_ON SPDXRef-COMPONENT-esp-partition
+Relationship: SPDXRef-COMPONENT-app-update DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-app-update DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+Relationship: SPDXRef-COMPONENT-app-update DEPENDS_ON SPDXRef-COMPONENT-efuse
+
+# bootloader component
+PackageName: component-bootloader
+SPDXID: SPDXRef-COMPONENT-bootloader
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-2-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2014, Kenneth MacKay</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/bootloader
+Relationship: SPDXRef-COMPONENT-bootloader DEPENDS_ON SPDXRef-SUBMODULE-bootloader-subproject-components-micro-ecc-micro-ecc
+
+# bootloader-subproject/components/micro-ecc/micro-ecc submodule
+PackageName: micro-ecc
+PackageSummary: <text>A small and fast ECDH and ECDSA implementation for 8-bit, 32-bit, and 64-bit processors</text>
+SPDXID: SPDXRef-SUBMODULE-bootloader-subproject-components-micro-ecc-micro-ecc
+PackageVersion: 1.1
+PackageSupplier: Person: Ken MacKay
+PackageDownloadLocation: https://github.com/kmackay/micro-ecc
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: OTHER repository https://github.com/kmackay/micro-ecc.git@24c60e243580c7868f4334a1ba3123481fe1aa48
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:micro-ecc_project:micro-ecc:1.1:*:*:*:*:*:*:*
+
+# bootloader_support component
+PackageName: component-bootloader_support
+SPDXID: SPDXRef-COMPONENT-bootloader-support
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2010-2021 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2016-2021 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/bootloader_support
+Relationship: SPDXRef-COMPONENT-bootloader-support DEPENDS_ON SPDXRef-COMPONENT-esp-app-format
+Relationship: SPDXRef-COMPONENT-bootloader-support DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-bootloader-support DEPENDS_ON SPDXRef-COMPONENT-heap
+Relationship: SPDXRef-COMPONENT-bootloader-support DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+Relationship: SPDXRef-COMPONENT-bootloader-support DEPENDS_ON SPDXRef-COMPONENT-efuse
+
+# cxx component
+PackageName: component-cxx
+SPDXID: SPDXRef-COMPONENT-cxx
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/cxx
+Relationship: SPDXRef-COMPONENT-cxx DEPENDS_ON SPDXRef-COMPONENT-pthread
+Relationship: SPDXRef-COMPONENT-cxx DEPENDS_ON SPDXRef-COMPONENT-esp-system
+
+# efuse component
+PackageName: component-efuse
+SPDXID: SPDXRef-COMPONENT-efuse
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2017-2021 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD
+2017-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2017-2023 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/efuse
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-esp-app-format
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-esp-partition
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-esp-system
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-efuse DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+
+# esp_app_format component
+PackageName: component-esp_app_format
+SPDXID: SPDXRef-COMPONENT-esp-app-format
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_app_format
+
+# esp_bootloader_format component
+PackageName: component-esp_bootloader_format
+SPDXID: SPDXRef-COMPONENT-esp-bootloader-format
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_bootloader_format
+
+# esp_common component
+PackageName: component-esp_common
+SPDXID: SPDXRef-COMPONENT-esp-common
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2016-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_common
+
+# esp_driver_cam component
+PackageName: component-esp_driver_cam
+SPDXID: SPDXRef-COMPONENT-esp-driver-cam
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_cam
+Relationship: SPDXRef-COMPONENT-esp-driver-cam DEPENDS_ON SPDXRef-COMPONENT-esp-driver-isp
+Relationship: SPDXRef-COMPONENT-esp-driver-cam DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-cam DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_gpio component
+PackageName: component-esp_driver_gpio
+SPDXID: SPDXRef-COMPONENT-esp-driver-gpio
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_gpio
+Relationship: SPDXRef-COMPONENT-esp-driver-gpio DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+
+# esp_driver_gptimer component
+PackageName: component-esp_driver_gptimer
+SPDXID: SPDXRef-COMPONENT-esp-driver-gptimer
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_gptimer
+Relationship: SPDXRef-COMPONENT-esp-driver-gptimer DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+
+# esp_driver_isp component
+PackageName: component-esp_driver_isp
+SPDXID: SPDXRef-COMPONENT-esp-driver-isp
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_isp
+Relationship: SPDXRef-COMPONENT-esp-driver-isp DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-isp DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_ledc component
+PackageName: component-esp_driver_ledc
+SPDXID: SPDXRef-COMPONENT-esp-driver-ledc
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_ledc
+Relationship: SPDXRef-COMPONENT-esp-driver-ledc DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-ledc DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_pcnt component
+PackageName: component-esp_driver_pcnt
+SPDXID: SPDXRef-COMPONENT-esp-driver-pcnt
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_pcnt
+Relationship: SPDXRef-COMPONENT-esp-driver-pcnt DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-pcnt DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_sdmmc component
+PackageName: component-esp_driver_sdmmc
+SPDXID: SPDXRef-COMPONENT-esp-driver-sdmmc
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_sdmmc
+Relationship: SPDXRef-COMPONENT-esp-driver-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-esp-driver-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+
+# esp_driver_sdspi component
+PackageName: component-esp_driver_sdspi
+SPDXID: SPDXRef-COMPONENT-esp-driver-sdspi
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_sdspi
+Relationship: SPDXRef-COMPONENT-esp-driver-sdspi DEPENDS_ON SPDXRef-COMPONENT-esp-driver-spi
+Relationship: SPDXRef-COMPONENT-esp-driver-sdspi DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-sdspi DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-esp-driver-sdspi DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+
+# esp_driver_spi component
+PackageName: component-esp_driver_spi
+SPDXID: SPDXRef-COMPONENT-esp-driver-spi
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_spi
+Relationship: SPDXRef-COMPONENT-esp-driver-spi DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-driver-spi DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-spi DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-spi DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_uart component
+PackageName: component-esp_driver_uart
+SPDXID: SPDXRef-COMPONENT-esp-driver-uart
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_uart
+Relationship: SPDXRef-COMPONENT-esp-driver-uart DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-driver-uart DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-uart DEPENDS_ON SPDXRef-COMPONENT-esp-ringbuf
+Relationship: SPDXRef-COMPONENT-esp-driver-uart DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_driver_usb_serial_jtag component
+PackageName: component-esp_driver_usb_serial_jtag
+SPDXID: SPDXRef-COMPONENT-esp-driver-usb-serial-jtag
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_driver_usb_serial_jtag
+Relationship: SPDXRef-COMPONENT-esp-driver-usb-serial-jtag DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-driver-usb-serial-jtag DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-driver-usb-serial-jtag DEPENDS_ON SPDXRef-COMPONENT-esp-ringbuf
+Relationship: SPDXRef-COMPONENT-esp-driver-usb-serial-jtag DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_event component
+PackageName: component-esp_event
+SPDXID: SPDXRef-COMPONENT-esp-event
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_event
+Relationship: SPDXRef-COMPONENT-esp-event DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-event DEPENDS_ON SPDXRef-COMPONENT-log
+Relationship: SPDXRef-COMPONENT-esp-event DEPENDS_ON SPDXRef-COMPONENT-esp-common
+Relationship: SPDXRef-COMPONENT-esp-event DEPENDS_ON SPDXRef-COMPONENT-freertos
+
+# esp_hw_support component
+PackageName: component-esp_hw_support
+SPDXID: SPDXRef-COMPONENT-esp-hw-support
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2010-2021 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2013-2021 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2016-2022 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2013-2022 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2016-2024 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2016-2021 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_hw_support
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-esp-security
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+Relationship: SPDXRef-COMPONENT-esp-hw-support DEPENDS_ON SPDXRef-COMPONENT-efuse
+
+# esp_mm component
+PackageName: component-esp_mm
+SPDXID: SPDXRef-COMPONENT-esp-mm
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_mm
+Relationship: SPDXRef-COMPONENT-esp-mm DEPENDS_ON SPDXRef-COMPONENT-heap
+Relationship: SPDXRef-COMPONENT-esp-mm DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+
+# esp_netif component
+PackageName: component-esp_netif
+SPDXID: SPDXRef-COMPONENT-esp-netif
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2001-2004 Swedish Institute of Computer Science
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_netif
+
+# esp_netif_stack component
+PackageName: component-esp_netif_stack
+SPDXID: SPDXRef-COMPONENT-esp-netif-stack
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_netif_stack
+
+# esp_partition component
+PackageName: component-esp_partition
+SPDXID: SPDXRef-COMPONENT-esp-partition
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2016-2022 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_partition
+Relationship: SPDXRef-COMPONENT-esp-partition DEPENDS_ON SPDXRef-COMPONENT-esp-system
+Relationship: SPDXRef-COMPONENT-esp-partition DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-esp-partition DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+Relationship: SPDXRef-COMPONENT-esp-partition DEPENDS_ON SPDXRef-COMPONENT-app-update
+
+# esp_pm component
+PackageName: component-esp_pm
+SPDXID: SPDXRef-COMPONENT-esp-pm
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2016-2024 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2016-2023 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2016-2022 Espressif Systems (Shanghai) CO LTD
+2016-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_pm
+Relationship: SPDXRef-COMPONENT-esp-pm DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-pm DEPENDS_ON SPDXRef-COMPONENT-esp-system
+Relationship: SPDXRef-COMPONENT-esp-pm DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# esp_psram component
+PackageName: component-esp_psram
+SPDXID: SPDXRef-COMPONENT-esp-psram
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2013-2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_psram
+Relationship: SPDXRef-COMPONENT-esp-psram DEPENDS_ON SPDXRef-COMPONENT-heap
+Relationship: SPDXRef-COMPONENT-esp-psram DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+Relationship: SPDXRef-COMPONENT-esp-psram DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+
+# esp_ringbuf component
+PackageName: component-esp_ringbuf
+SPDXID: SPDXRef-COMPONENT-esp-ringbuf
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_ringbuf
+
+# esp_rom component
+PackageName: component-esp_rom
+SPDXID: SPDXRef-COMPONENT-esp-rom
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2010-2021 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2015,2016 Intel Corporation
+2021 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2015, 2016 Intel Corporation.
+2016 Intel Corporation
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2003-2005, Jouni Malinen <j@w1.fi>
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2017 PHYTEC Messtechnik GmbH
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2006 Bertrik Sikken (bertrik@sikken.nl)
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_rom
+Relationship: SPDXRef-COMPONENT-esp-rom DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-esp-rom DEPENDS_ON SPDXRef-COMPONENT-hal
+
+# esp_security component
+PackageName: component-esp_security
+SPDXID: SPDXRef-COMPONENT-esp-security
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_security
+Relationship: SPDXRef-COMPONENT-esp-security DEPENDS_ON SPDXRef-COMPONENT-efuse
+Relationship: SPDXRef-COMPONENT-esp-security DEPENDS_ON SPDXRef-COMPONENT-esp-system
+Relationship: SPDXRef-COMPONENT-esp-security DEPENDS_ON SPDXRef-COMPONENT-esp-hw-support
+Relationship: SPDXRef-COMPONENT-esp-security DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+
+# esp_system component
+PackageName: component-esp_system
+SPDXID: SPDXRef-COMPONENT-esp-system
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2017-2021 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2017-2023 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2018-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_system
+Relationship: SPDXRef-COMPONENT-esp-system DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-esp-system DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-esp-system DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-esp-system DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-esp-system DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+
+# esp_timer component
+PackageName: component-esp_timer
+SPDXID: SPDXRef-COMPONENT-esp-timer
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2017-2025 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_timer
+
+# esp_vfs_console component
+PackageName: component-esp_vfs_console
+SPDXID: SPDXRef-COMPONENT-esp-vfs-console
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esp_vfs_console
+Relationship: SPDXRef-COMPONENT-esp-vfs-console DEPENDS_ON SPDXRef-COMPONENT-vfs
+Relationship: SPDXRef-COMPONENT-esp-vfs-console DEPENDS_ON SPDXRef-COMPONENT-esp-driver-usb-serial-jtag
+
+# espressif__esp-dsp component
+PackageName: component-espressif__esp-dsp
+PackageSummary: <text>ESP-DSP is the official DSP library for Espressif SoCs.</text>
+SPDXID: SPDXRef-COMPONENT-espressif--esp-dsp
+PackageVersion: 1.7.0
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: https://github.com/espressif/esp-dsp
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository git://github.com/espressif/esp-dsp.git
+
+# espressif__esp_tinyusb component
+PackageName: component-espressif__esp_tinyusb
+PackageSummary: <text>Espressif's additions to TinyUSB</text>
+SPDXID: SPDXRef-COMPONENT-espressif--esp-tinyusb
+PackageVersion: 1.7.6~1
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: https://github.com/espressif/esp-usb/tree/master/device/esp_tinyusb
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2019 Ha Thach (tinyusb.org),
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository git://github.com/espressif/esp-usb.git
+Relationship: SPDXRef-COMPONENT-espressif--esp-tinyusb DEPENDS_ON SPDXRef-COMPONENT-vfs
+Relationship: SPDXRef-COMPONENT-espressif--esp-tinyusb DEPENDS_ON SPDXRef-COMPONENT-usb
+Relationship: SPDXRef-COMPONENT-espressif--esp-tinyusb DEPENDS_ON SPDXRef-COMPONENT-espressif--tinyusb
+
+# espressif__tinyusb component
+PackageName: component-espressif__tinyusb
+PackageSummary: <text>TinyUSB ported to Espressif's SoCs</text>
+SPDXID: SPDXRef-COMPONENT-espressif--tinyusb
+PackageVersion: 0.18.0~4
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Person: Ha Thach <thach@tinyusb.org>
+PackageDownloadLocation: https://docs.tinyusb.org/en/latest/
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause AND MIT AND Unlicense
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020 Diego Elio Pettenò
+2022 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository git://github.com/espressif/tinyusb.git
+Relationship: SPDXRef-COMPONENT-espressif--tinyusb DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+
+# esptool_py component
+PackageName: component-esptool_py
+SPDXID: SPDXRef-COMPONENT-esptool-py
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/esptool_py
+
+# fatfs component
+PackageName: FatFs
+PackageSummary: <text>Generic FAT Filesystem Module for embedded systems.</text>
+SPDXID: SPDXRef-COMPONENT-fatfs
+PackageVersion: R0.15
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Person: ChaN
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/fatfs
+Relationship: SPDXRef-COMPONENT-fatfs DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-fatfs DEPENDS_ON SPDXRef-COMPONENT-vfs
+
+# freertos component
+PackageName: component-freertos
+SPDXID: SPDXRef-COMPONENT-freertos
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2017-2021 Espressif Systems (Shanghai) CO LTD
+2015-2019 Cadence Design Systems, Inc.
+2020 Amazon.com, Inc. or its affiliates
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2021 Amazon.com, Inc. or its affiliates
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2020 Cambridge Consultants Ltd
+2015-2019 Cadence Design Systems, Inc
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2020 Cambridge Consultants Ltd.</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/freertos
+Relationship: SPDXRef-COMPONENT-freertos DEPENDS_ON SPDXRef-SUBPACKAGE-freertos-FreeRTOS-Kernel
+
+# freertos-FreeRTOS-Kernel subpackage
+PackageName: freertos
+PackageSummary: <text>An open-source, real-time operating system (RTOS) with additional features and patches from Espressif.</text>
+SPDXID: SPDXRef-SUBPACKAGE-freertos-FreeRTOS-Kernel
+PackageVersion: 10.5.1
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Organization: Amazon Web Services
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2015-2019 Cadence Design Systems, Inc.
+2021 Amazon.com, Inc. or its affiliates
+2020 Cambridge Consultants Ltd
+2015-2019 Cadence Design Systems, Inc
+2020 Cambridge Consultants Ltd.</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/freertos/FreeRTOS-Kernel
+ExternalRef: SECURITY cpe23Type cpe:2.3:o:amazon:freertos:10.5.1:*:*:*:*:*:*:*
+PackageComment: <text>
+# The cve-exclude-list list contains CVEs, which were already evaluated and the package is not vulnerable.
+cve-exclude-list:
+-   cve: CVE-2024-28115
+    reason: Affects only ARMv7-M MPU ports, and ARMv8-M ports with Memory Protected
+        Unit (MPU) support enabled
+</text>
+
+# hal component
+PackageName: component-hal
+SPDXID: SPDXRef-COMPONENT-hal
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+Relationship: SPDXRef-COMPONENT-hal DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-hal DEPENDS_ON SPDXRef-COMPONENT-esp-rom
+
+# heap component
+PackageName: component-heap
+SPDXID: SPDXRef-COMPONENT-heap
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2023 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2006-2016 Matthew Conte
+2017-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/heap
+Relationship: SPDXRef-COMPONENT-heap DEPENDS_ON SPDXRef-SUBMODULE-heap-tlsf
+Relationship: SPDXRef-COMPONENT-heap DEPENDS_ON SPDXRef-COMPONENT-soc
+
+# heap-tlsf submodule
+PackageName: submodule-heap-tlsf
+SPDXID: SPDXRef-SUBMODULE-heap-tlsf
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2006-2016 Matthew Conte
+2024 Matthew Conte</text>
+ExternalRef: OTHER repository https://github.com/espressif/tlsf.git@2867f6883a12920b1969ff9624c0ab0e4185c2ce
+
+# log component
+PackageName: component-log
+SPDXID: SPDXRef-COMPONENT-log
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/log
+Relationship: SPDXRef-COMPONENT-log DEPENDS_ON SPDXRef-COMPONENT-hal
+Relationship: SPDXRef-COMPONENT-log DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-log DEPENDS_ON SPDXRef-COMPONENT-esp-hw-support
+
+# lwip component
+PackageName: component-lwip
+SPDXID: SPDXRef-COMPONENT-lwip
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2001-2003 Swedish Institute of Computer Science
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2020 Francesco Giancane <francesco.giancane@accenture.com>
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2001 Swedish Institute of Computer Science
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2016 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2001-2004 Swedish Institute of Computer Science
+2017-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/lwip
+Relationship: SPDXRef-COMPONENT-lwip DEPENDS_ON SPDXRef-SUBMODULE-lwip-lwip
+Relationship: SPDXRef-COMPONENT-lwip DEPENDS_ON SPDXRef-COMPONENT-vfs
+
+# lwip-lwip submodule
+PackageName: lwip
+PackageSummary: <text>A Lightweight TCP/IP stack with additional features and patches from Espressif.</text>
+SPDXID: SPDXRef-SUBMODULE-lwip-lwip
+PackageVersion: 2.2.0
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Organization: non-GNU software and documentation, lwIP Project <lwip-members@nongnu.org>
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: OTHER repository https://github.com/espressif/esp-lwip.git@ebabd6d79c120c5d4415755aab1d908d8b5fa372
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:lwip_project:lwip:2.2.0:*:*:*:*:*:*:*
+
+# main component
+PackageName: component-main
+SPDXID: SPDXRef-COMPONENT-main
+PackageVersion: v1.0.0-8-gbb17a85-dirty
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: NOASSERTION
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-spi
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-cam
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-pcnt
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-espressif--tinyusb
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-isp
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-ledc
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-espressif--esp-dsp
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-espressif--esp-tinyusb
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-usb
+Relationship: SPDXRef-COMPONENT-main DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gptimer
+
+# mbedtls component
+PackageName: component-mbedtls
+SPDXID: SPDXRef-COMPONENT-mbedtls
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2020-2022 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+The Mbed TLS Contributors
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/mbedtls
+Relationship: SPDXRef-COMPONENT-mbedtls DEPENDS_ON SPDXRef-SUBMODULE-mbedtls-mbedtls
+Relationship: SPDXRef-COMPONENT-mbedtls DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-mbedtls DEPENDS_ON SPDXRef-COMPONENT-esp-pm
+Relationship: SPDXRef-COMPONENT-mbedtls DEPENDS_ON SPDXRef-COMPONENT-esp-hw-support
+
+# mbedtls-mbedtls submodule
+PackageName: mbed_tls
+PackageSummary: <text>An open source, portable, easy to use, readable and flexible SSL library with additional features and patches from Espressif.</text>
+SPDXID: SPDXRef-SUBMODULE-mbedtls-mbedtls
+PackageVersion: 3.6.3
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Organization: Trusted Firmware <mbed-tls-security@lists.trustedfirmware.org>
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: OTHER repository https://github.com/espressif/mbedtls.git@98ae8db06b8acc1dc1c6b1f78c2719cb776f4147
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:arm:mbed_tls:3.6.3:*:*:*:*:*:*:*
+
+# newlib component
+PackageName: newlib
+PackageSummary: <text>An open-source C standard library implementation with additional features and patches from Espressif.</text>
+SPDXID: SPDXRef-COMPONENT-newlib
+PackageVersion: 4.3.0
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageOriginator: Organization: Red Hat Incorporated
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND BSD-2-Clause-Views AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2017 SiFive Inc.
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+1994-2009 Red Hat, Inc.</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/newlib
+ExternalRef: SECURITY cpe23Type cpe:2.3:a:newlib_project:newlib:4.3.0:*:*:*:*:*:*:*
+PackageComment: <text>
+# The cve-exclude-list list contains CVEs, which were already evaluated and the package is not vulnerable.
+cve-exclude-list:
+-   cve: CVE-2024-30949
+    reason: A vulnerability was discovered in the gettimeofday system call implementation
+        within the RISC-V libgloss component of Newlib. ESP-IDF does not link against
+        libgloss for RISC-V, hence the issue is not directly applicable. Still, the
+        relevant fix has been patched through https://github.com/espressif/newlib-esp32/commit/047ba47013c2656a1e7838dc86cbc75aeeaa67a7
+</text>
+Relationship: SPDXRef-COMPONENT-newlib DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-newlib DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+
+# partition_table component
+PackageName: component-partition_table
+SPDXID: SPDXRef-COMPONENT-partition-table
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2018-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/partition_table
+
+# pthread component
+PackageName: component-pthread
+SPDXID: SPDXRef-COMPONENT-pthread
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2022-2024 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/pthread
+
+# riscv component
+PackageName: component-riscv
+SPDXID: SPDXRef-COMPONENT-riscv
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2017-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/riscv
+Relationship: SPDXRef-COMPONENT-riscv DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-riscv DEPENDS_ON SPDXRef-COMPONENT-hal
+
+# sdmmc component
+PackageName: component-sdmmc
+SPDXID: SPDXRef-COMPONENT-sdmmc
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND ISC
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2006 Uwe Stuehler <uwe@openbsd.org></text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/sdmmc
+Relationship: SPDXRef-COMPONENT-sdmmc DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-sdmmc DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+
+# soc component
+PackageName: component-soc
+SPDXID: SPDXRef-COMPONENT-soc
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2010-2021 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2018-2022 Espressif Systems (Shanghai) CO LTD
+2019-2025 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2021-2023 Espressif Systems (Shanghai) CO LTD
+2010-2022 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2017-2024 Espressif Systems (Shanghai) CO LTD
+2017-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2020-2025 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2010-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2016-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2018-2024 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2017-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2017-2021 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2010-2025 Espressif Systems (Shanghai) CO LTD
+2020-2021 Espressif Systems (Shanghai) CO LTD
+2017-2023 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2018-2023 Espressif Systems (Shanghai) CO LTD
+2020-2023 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2019-2023 Espressif Systems (Shanghai) CO LTD
+2018-2021 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/soc
+
+# spi_flash component
+PackageName: component-spi_flash
+SPDXID: SPDXRef-COMPONENT-spi-flash
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND (CC0-1.0 OR Unlicense)
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2019-2022 Espressif Systems (Shanghai) CO LTD
+2020-2022 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2010-2024 Espressif Systems (Shanghai) CO LTD
+2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2019-2021 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2019-2024 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD
+2021-2022 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/spi_flash
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-soc
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-bootloader-support
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-hal
+Relationship: SPDXRef-COMPONENT-spi-flash DEPENDS_ON SPDXRef-COMPONENT-app-update
+
+# usb component
+PackageName: component-usb
+SPDXID: SPDXRef-COMPONENT-usb
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2021-2025 Espressif Systems (Shanghai) CO LTD
+2023-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2024-2025 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/usb
+Relationship: SPDXRef-COMPONENT-usb DEPENDS_ON SPDXRef-COMPONENT-esp-mm
+Relationship: SPDXRef-COMPONENT-usb DEPENDS_ON SPDXRef-COMPONENT-esp-psram
+Relationship: SPDXRef-COMPONENT-usb DEPENDS_ON SPDXRef-COMPONENT-esp-driver-gpio
+
+# vfs component
+PackageName: component-vfs
+SPDXID: SPDXRef-COMPONENT-vfs
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2015-2025 Espressif Systems (Shanghai) CO LTD
+2019-2022 Espressif Systems (Shanghai) CO LTD
+2022-2023 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2018-2023 Espressif Systems (Shanghai) CO LTD
+2020-2024 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2025 Espressif Systems (Shanghai) CO LTD
+2024 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2022 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/vfs
+Relationship: SPDXRef-COMPONENT-vfs DEPENDS_ON SPDXRef-COMPONENT-esp-timer
+Relationship: SPDXRef-COMPONENT-vfs DEPENDS_ON SPDXRef-COMPONENT-esp-driver-usb-serial-jtag
+Relationship: SPDXRef-COMPONENT-vfs DEPENDS_ON SPDXRef-COMPONENT-esp-vfs-console
+
+# wear_levelling component
+PackageName: component-wear_levelling
+SPDXID: SPDXRef-COMPONENT-wear-levelling
+PackageVersion: v5.5-dirty
+PackageSupplier: Organization: Espressif Systems (Shanghai) CO LTD
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: Apache-2.0 AND CC0-1.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: <text>2015-2024 Espressif Systems (Shanghai) CO LTD
+2022-2025 Espressif Systems (Shanghai) CO LTD
+2015-2022 Espressif Systems (Shanghai) CO LTD
+2016-2023 Espressif Systems (Shanghai) CO LTD
+2023-2025 Espressif Systems (Shanghai) CO LTD
+2015-2023 Espressif Systems (Shanghai) CO LTD
+2021-2024 Espressif Systems (Shanghai) CO LTD
+2015-2021 Espressif Systems (Shanghai) CO LTD</text>
+ExternalRef: OTHER repository https://github.com/espressif/esp-idf.git@8c750b088c7cd857d079c0eeb495da199b359461#components/wear_levelling
+Relationship: SPDXRef-COMPONENT-wear-levelling DEPENDS_ON SPDXRef-COMPONENT-esp-partition
+Relationship: SPDXRef-COMPONENT-wear-levelling DEPENDS_ON SPDXRef-COMPONENT-spi-flash
+
